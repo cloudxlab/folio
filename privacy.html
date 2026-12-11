@@ -57,6 +57,7 @@
         <tr><td>Ratings and book details (year, genres) shown in your library</td><td>The book’s title and author</td><td><a href="https://openlibrary.org/">Open Library</a> (Internet Archive) and <a href="https://developers.google.com/books">Google Books</a></td></tr>
         <tr><td>Looking up a word or name you selected</td><td>The selected word or phrase</td><td><a href="https://dictionaryapi.dev/">Free Dictionary API</a>, <a href="https://www.wiktionary.org/">Wiktionary</a> and <a href="https://www.wikipedia.org/">Wikipedia</a></td></tr>
         <tr><td>Opening a link you tap (for example, a book’s Open Library page)</td><td>The page request</td><td>That website, in your browser</td></tr>
+        <tr><td>Tapping <i>Search Google for this page</i> after a search by photo found nothing in your library</td><td>A few words read from your photo, shown to you before you tap</td><td>Google, in your browser</td></tr>
       </tbody>
     </table>
     <p>As with any internet request, these services can see your device’s IP address and the request itself. Their own privacy policies apply to what they do with it. Folio sends no identifiers, no account details, and never the contents of your books.</p>
@@ -71,9 +72,9 @@
     <ul>
       <li><b>Files:</b> Folio only sees files you pick or share with it.</li>
       <li><b>Notifications</b> (optional): used to show PDF conversion progress or problems, and read-aloud controls on Android. Nothing is sent from your device.</li>
-      <li><b>Camera</b> (iPhone, optional): asked for only when you tap <i>Sync to physical</i> and choose to take a photo. On Android the phone’s own camera app takes the photo, so Folio needs no permission.</li>
-      <li><b>Photos:</b> when you choose a photo for <i>Sync to physical</i>, Folio sees only that one photo, through the system photo picker.</li>
-      <li>Sync to physical reads the words in the photo on your phone (Apple’s built-in text recognition on iPhone, the open-source Tesseract engine built into Folio on Android). The photo and its text are not saved or sent anywhere.</li>
+      <li><b>Camera</b> (iPhone, optional): asked for only when you tap <i>Sync to physical</i> or <i>Search by photo</i> and choose to take a photo. On Android the phone’s own camera app takes the photo, so Folio needs no permission.</li>
+      <li><b>Photos:</b> when you choose a photo for <i>Sync to physical</i> or <i>Search by photo</i>, Folio sees only that one photo, through the system photo picker.</li>
+      <li>Sync to physical and Search by photo read the words in the photo on your phone (Apple’s built-in text recognition on iPhone, the open-source Tesseract engine built into Folio on Android) and look for them in your own books on your phone. The photo and its text are not saved or sent anywhere, unless you tap <i>Search Google for this page</i>, which sends the few words it shows you.</li>
       <li>Folio does not ask for your location, contacts, microphone or tracking permission.</li>
     </ul>
 
