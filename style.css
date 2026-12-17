@@ -94,6 +94,7 @@ section { padding: 72px 0; }
 .showcase .shot { justify-self: center; width: 280px; border-radius: 40px; padding: 9px; background: #111; box-shadow: var(--shadow); }
 .showcase .shot img { border-radius: 32px; }
 .showcase .shot.clip { padding: 0; border-radius: 24px; overflow: hidden; }
+.shot.screen video { display: block; width: 100%; height: auto; border-radius: 32px; background: #000; }
 .shot.clip video { display: block; width: 100%; height: auto; }
 .showcase h2 { font-size: clamp(28px, 3.6vw, 36px); margin-bottom: 14px; }
 .showcase p { color: var(--ink-2); font-size: 18px; margin: 0 0 14px; }
